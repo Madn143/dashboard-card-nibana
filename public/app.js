@@ -1,7 +1,7 @@
 angular.module('LicenseApp', [])
   .service('DataService', function($http) {
     this.getUtilizationData = function() {
-      return $http.get('http://localhost:3000/api/utilization')
+      return $http.get('data.json')
         .then(function(response) {
           return response.data;
         })
