@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc; /* Soft slate/gray background */
+}
+
+/* Card Styling to match Toolbar */
+.card {
+  border-radius: 16px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: #ffffff;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04) !important;
+}
+
+.card-header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+  border-top-left-radius: 16px !important;
+  border-top-right-radius: 16px !important;
+  padding: 1.25rem 1.5rem;
+}
+
+/* Soft Pill Badges */
+.badge {
+  border-radius: 9999px !important;
+  padding: 0.5rem 0.85rem !important;
+  font-weight: 600;
+  font-size: 0.8rem;
+  border: none !important; /* Remove harsh borders */
+  display: inline-block;
+}
+
+.badge-soft-success {
+  background-color: #d1fae5 !important;
+  color: #065f46 !important;
+}
+
+.badge-soft-warning {
+  background-color: #fef3c7 !important;
+  color: #92400e !important;
+}
+
+.badge-soft-danger {
+  background-color: #fee2e2 !important;
+  color: #991b1b !important;
+}
+
+/* Gauge Styles */
+.gauge-container {
+  position: relative;
+  width: 100%;
+  max-width: 140px;
+  margin: 0 auto;
+}
+
+.gauge-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gauge-svg path {
+  transition: stroke-dashoffset 1s ease-out;
+}
+
+.gauge-text {
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.gauge-label {
+  position: absolute;
+  bottom: -22px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Stats Grid */
+.stat-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
